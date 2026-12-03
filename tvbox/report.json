@@ -1,6 +1,6 @@
 {
- "ts": 1796031185,
- "elapsed": 182.7,
+ "ts": 1796290405,
+ "elapsed": 189.8,
  "depth": "l3",
  "sources_total": 206,
  "sources_ok": 63,
@@ -9,31 +9,31 @@
   "decode_fail": 16,
   "encrypted": 6,
   "fetch_fail": 43,
-  "http_404": 48,
+  "http_404": 47,
   "http_423": 7,
   "no_sites": 3,
-  "http_403": 2,
+  "http_403": 3,
   "http_401": 2,
   "nested_multi": 16
  },
  "sites_total": 1956,
  "sites_uniq": 697,
- "sites_ok": 190,
- "sites_kept": 456,
+ "sites_ok": 189,
+ "sites_kept": 448,
  "lines": 5,
- "all_sites": 456,
+ "all_sites": 448,
  "summary": [
   {
    "name": "全能聚合",
    "jar": "(全部)",
-   "sites": 456,
+   "sites": 448,
    "lives": 269,
-   "sources": 48
+   "sources": 47
   },
   {
    "name": "聚合01·lem1125.jar",
    "jar": "https://g.3344550.xyz/https:/raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1125.jar",
-   "sites": 79,
+   "sites": 78,
    "lives": 14,
    "sources": 1
   },
@@ -54,7 +54,7 @@
   {
    "name": "聚合04·pg.jar",
    "jar": "https://g.3344550.xyz/https:/raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/pg.jar",
-   "sites": 40,
+   "sites": 39,
    "lives": 40,
    "sources": 1
   }
@@ -106,14 +106,14 @@
    "note": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
-   "url": "http://liulian1993.vip:5555/tvbox/lib/ziji/ziji.json",
-   "state": "fetch_fail",
-   "note": "<urlopen error [Errno -2] Name or service not known>"
-  },
-  {
    "url": "https://100km.top/0",
    "state": "fetch_fail",
    "note": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "url": "http://liulian1993.vip:5555/tvbox/lib/ziji/ziji.json",
+   "state": "fetch_fail",
+   "note": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "url": "http://kv.zwc365.com/tv.json",
@@ -124,11 +124,6 @@
    "url": "http://rihou.cc:555/nzk/nzk0722.json",
    "state": "fetch_fail",
    "note": "<urlopen error [Errno -5] No address associated with hostname>"
-  },
-  {
-   "url": "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/9918.json",
-   "state": "http_404",
-   "note": ""
   },
   {
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wwb521/live/refs/heads/main/movies.json",
@@ -156,6 +151,11 @@
    "note": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
+   "url": "https://moyu.xiyan.life",
+   "state": "fetch_fail",
+   "note": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
    "url": "https://gitee.com/nianxinxz/miao/raw/master/tvbox.json",
    "state": "http_423",
    "note": ""
@@ -171,14 +171,9 @@
    "note": "[Errno 104] Connection reset by peer"
   },
   {
-   "url": "https://d.kstore.space/download/7587/amin.json",
-   "state": "http_403",
+   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/ok.json",
+   "state": "http_404",
    "note": ""
-  },
-  {
-   "url": "https://moyu.xiyan.life",
-   "state": "fetch_fail",
-   "note": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "url": "https://gitee.com/hyxuan_admin/xnf/raw/master/xnf.json",
@@ -186,28 +181,33 @@
    "note": ""
   },
   {
-   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/wwb521/live/main/movies.json",
+   "url": "https://d.kstore.space/download/7587/amin.json",
+   "state": "http_403",
+   "note": ""
+  },
+  {
+   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/bb.json",
    "state": "http_404",
    "note": ""
   },
   {
-   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/xmbjm/xmbjmjk/main/xmbjm.json",
+   "url": "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/ok.txt",
    "state": "http_404",
    "note": ""
   },
   {
-   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/xsyszf/tvboxtg/main/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/api.json",
+   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/xmbjm/xmbjm/main/api.json",
+   "state": "http_404",
+   "note": ""
+  },
+  {
+   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/alantang1977/X/main/X.json",
    "state": "http_404",
    "note": ""
   },
   {
    "url": "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/XBPQ.json",
-   "state": "http_404",
-   "note": ""
-  },
-  {
-   "url": "http://fmys.top/fmys.json",
-   "state": "http_404",
+   "state": "http_403",
    "note": ""
   },
   {
@@ -221,17 +221,12 @@
    "note": ""
   },
   {
-   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/cyao2q/files/master/n.json",
+   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/xsyszf/tvboxtg/main/%E5%B0%91%E5%84%BF%E9%A2%91%E9%81%93/api.json",
    "state": "http_404",
    "note": ""
   },
   {
-   "url": "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/0825.txt",
-   "state": "http_404",
-   "note": ""
-  },
-  {
-   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/aa123jg/tvbox/main/wyyk/wyyk.json",
+   "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/T00700/TVBoxSE/master/FongMi.json",
    "state": "http_404",
    "note": ""
   },
@@ -241,12 +236,22 @@
    "note": ""
   },
   {
+   "url": "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/0825.txt",
+   "state": "http_404",
+   "note": ""
+  },
+  {
    "url": "http://152.32.170.60/ddx/TVBox/raw/branch/master/t4.json",
    "state": "fetch_fail",
    "note": "<urlopen error [Errno 111] Connection refused>"
   },
   {
-   "url": "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/ok.txt",
+   "url": "https://s2.pub/cally",
+   "state": "fetch_fail",
+   "note": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/9918.json",
    "state": "http_404",
    "note": ""
   },
@@ -254,11 +259,6 @@
    "url": "https://gitee.com/shangyunvip/shangyunvipdc/raw/master/duoduo/dduo.json",
    "state": "http_423",
    "note": ""
-  },
-  {
-   "url": "https://s2.pub/cally",
-   "state": "fetch_fail",
-   "note": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "url": "http://xn--6or72pr6g3ly.tvbox.xn--fiqs8s",
