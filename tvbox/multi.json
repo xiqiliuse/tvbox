@@ -1,11 +1,11 @@
 {
  "urls": [
   {
-   "name": "全能聚合（453站）",
+   "name": "全能聚合（448站）",
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiqiliuse/tvbox/main/tvbox/groups/group_00_all.json"
   },
   {
-   "name": "聚合01·lem1125.jar（79站）",
+   "name": "聚合01·lem1125.jar（78站）",
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiqiliuse/tvbox/main/tvbox/groups/group_01.json"
   },
   {
@@ -17,7 +17,7 @@
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiqiliuse/tvbox/main/tvbox/groups/group_03.json"
   },
   {
-   "name": "聚合04·pg.jar（38站）",
+   "name": "聚合04·pg.jar（39站）",
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiqiliuse/tvbox/main/tvbox/groups/group_04.json"
   }
  ]
